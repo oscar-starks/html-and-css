@@ -1,0 +1,275 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+body {
+  background-color: #8cb8f4;
+  display: flex;
+  height: 100vh;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 0;
+  padding: 4rem;
+}
+
+.work-with-us {
+  flex: 1;
+  order: -1;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  background-color: #4285f4;
+}
+
+.register-form {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-width: 2px;
+  background-color: white;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  position: relative; /* create positioning context for .login */
+}
+
+.name-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.name-row .input-box {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid grey;
+  border-radius: 5px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border: solid white;
+  border-radius: 5px;
+  color: rgb(63, 55, 55);
+  cursor: pointer;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.description {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.main-logo {
+  align-items: center;
+  padding-left: 170px;
+}
+
+.google-logo,
+.linkedin-logo {
+  width: 20px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.padlock {
+  width: 16px;
+  height: 16px;
+}
+
+.work-head1 {
+  color: white;
+  text-align: left;
+  width: 100%;
+  padding-bottom: 20px;
+  padding-top: 100px;
+}
+
+.work-head2 {
+  color: white;
+  text-align: left;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.work-with-us p {
+  color: white;
+  text-align: left;
+  width: 100%;
+  /* margin-top: 20px; */
+}
+
+.work-with-us-base {
+  color: white;
+  text-align: left;
+  margin-top: 150px;
+  border: solid;
+  border-radius: 5px;
+  padding: 20px;
+  background: rgba(250, 247, 247, 0.4);
+  backdrop-filter: blur(20px);
+}
+
+.work-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.base-heading {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  margin: 0px;
+}
+
+.avatar-description {
+  font-size: 12px;
+  margin: 0;
+}
+
+.heading-with-avatar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14.5px;
+  margin: 15px 0 15px;
+
+  /* width: 100%; */
+}
+.remember-forgot label {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  white-space: nowrap;
+  gap: 5px;
+  color: #000;
+}
+
+.remember-password {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.remember-password:hover {
+  text-decoration: underline;
+}
+
+.login {
+  font-size: 14.5px;
+  text-align: center;
+  margin: 0; /* use absolute positioning instead of margins */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 25px; /* 10px from bottom of .register-form */
+  z-index: 10;
+}
+
+.login a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.vector {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 50px;
+  margin-left: 500px;
+  color: #555;
+  width: 100%;
+}
